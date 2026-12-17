@@ -7,7 +7,7 @@ Use it for anything that needs CS2 item data: inventory viewers, trading sites, 
 Every endpoint is a JSON file on GitHub, just GET it.
 
 - Base URL: `https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/{language}/{file}`
-- Hosted languages: `en`, `zh-CN`
+- Hosted languages: `en`, `pl`
 - Docs: https://bymykel.github.io/CSGO-API/
 - Source: https://github.com/ByMykel/CSGO-API
 
